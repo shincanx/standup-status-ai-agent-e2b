@@ -1,0 +1,5 @@
+Build entry 2 for the Standup Status AI agent one-liner bounty on make.fun.
+Write a standup status in Shipped / Working / Blocked format, at most 160 characters.
+The status: shipped a hallucination check, working on caching tool results, blocked by context eviction.
+main.py must write the line to entry.txt inside $MAKEFUN_OUTPUT_DIR.
+Include README badges, commit, push, run the pre-submit guard and the kit check once; do not submit.
